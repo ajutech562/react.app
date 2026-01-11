@@ -1,5 +1,5 @@
 import AnimateOnScroll from "@/components/animate-on-scroll"
-import StatCard from "@/components/stat-card"
+import StatCard from "../components/stat-card"
 
 export default function Dashboard() {
   return (
